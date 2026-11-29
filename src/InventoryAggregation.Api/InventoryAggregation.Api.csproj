@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <ProjectReference Include="..\InventoryAggregation.Core\InventoryAggregation.Core.csproj" />
+    <ProjectReference Include="..\InventoryAggregation.Infrastructure\InventoryAggregation.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>3f5ed225-a58e-4873-9a02-eab5b68de777</UserSecretsId>
+  </PropertyGroup>
+
+</Project>
